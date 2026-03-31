@@ -1,7 +1,6 @@
 A CRUD-based Library Management System built using Java, JDBC, and MySQL.
 It allows managing books, students, and issue/return records while demonstrating backend development concepts like database connectivity, modular design, and input validation.
 
-
 ✨Features :-
   1) ➕ Add, ✏️ Update, ❌ Delete, 📖 View books
   2) Manage student records
